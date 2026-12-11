@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Your Name] — Software Engineer & CTO</title>
+  <meta name="description" content="[Your Name] — Software engineer, full-stack developer and CTO. From a first line of C++ to leading technology for a growing product." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="logo"><span class="logo-mark">&lt;/&gt;</span> [Your Name]</a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow mono"><span class="dot"></span> Software Engineer · Full-Stack Developer · CTO</p>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">[Your Name]</span>.<br />
+          I build software — <br class="br-md" />and the teams behind it.
+        </h1>
+        <p class="hero-sub">
+          I didn't start in computer science. I found programming at university, learned it by
+          shipping real projects, and grew from frontend intern to leading technology for a
+          product used by creators and learners.
+        </p>
+        <div class="hero-actions">
+          <a href="#journey" class="btn btn-primary">Read my story</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+
+        <div class="terminal reveal">
+          <div class="terminal-bar"><i></i><i></i><i></i><span class="mono">~/career</span></div>
+          <pre class="mono" id="typed"></pre>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="section-label mono">01 — About</p>
+          <h2 class="section-title">An unconventional path into engineering.</h2>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            In high school I studied a completely different field. When I entered university in
+            <strong>[Fall 2020]</strong>, I chose Computer Engineering — and quickly realized I
+            enjoyed building things far more than just studying them.
+          </p>
+          <p>
+            Since then, most of what I know I learned by doing: on small teams, on real client
+            projects, and eventually on a product we built from its first lines of code.
+            Along the way my work moved from implementing features to shaping how the whole
+            system is designed, built, and run.
+          </p>
+          <p>
+            Today I work as <strong>CTO at [Company Name]</strong>, where I'm responsible for
+            technical direction, architecture, and the engineering that keeps the product moving.
+          </p>
+          <div class="stats">
+            <div class="stat"><span class="stat-num">[20XX]</span><span class="stat-label">Wrote my first line of code</span></div>
+            <div class="stat"><span class="stat-num">Full-stack</span><span class="stat-label">Frontend to infrastructure</span></div>
+            <div class="stat"><span class="stat-num">CTO</span><span class="stat-label">Current role</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label mono">02 — Journey</p>
+          <h2 class="section-title">From first semester to technical leadership.</h2>
+          <p class="section-sub">Six chapters. Each one added a little more responsibility than the last.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-marker"><span>01</span></div>
+            <div class="tl-card">
+              <p class="tl-date mono">[Fall 2020]</p>
+              <h3>Discovering programming</h3>
+              <p>
+                After a high school education in a different field, I started Computer Engineering at
+                <strong>[University Name]</strong>. In the first two semesters I learned programming
+                fundamentals with C++ and Python — and started exploring web development on the side,
+                because I wanted to build things people could actually use.
+              </p>
+              <div class="tags"><span>C++</span><span>Python</span><span>Programming fundamentals</span><span>Web basics</span></div>
+            </div>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-marker"><span>02</span></div>
+            <div class="tl-card">
+              <p class="tl-date mono">[Summer 2021]</p>
+              <h3>First job — Web Development Intern</h3>
+              <p>
+                At the end of my second semester I joined <strong>[Company Name]</strong> as a frontend-focused
+                intern in its external projects division. It was my first real codebase, real deadlines,
+                and real clients.
+              </p>
+              <div class="tags"><span>Frontend</span><span>Teamwork</span><span>Client projects</span></div>
+            </div>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-marker"><span>03</span></div>
+            <div class="tl-card">
+              <p class="tl-date mono">[2021 — 2023]</p>
+              <h3>Becoming full-stack</h3>
+              <p>
+                Our team was small and responsibilities were shared, so I didn't stay in one lane. Over about
+                two years I worked across frontend, backend, databases, servers, and deployment — and learned
+                how a piece of software lives through its entire lifecycle.
+              </p>
+              <div class="tags"><span>Backend</span><span>Databases</span><span>Servers</span><span>Deployment</span></div>
+            </div>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-marker"><span>04</span></div>
+            <div class="tl-card">
+              <p class="tl-date mono">[2023]</p>
+              <h3>Moving to the core organization</h3>
+              <p>
+                I moved into the core engineering team to work on a major new version of an existing enterprise
+                platform — adapting it to run as a mini-app inside a messaging ecosystem.
+              </p>
+              <div class="tags"><span>Platform integration</span><span>Architecture</span><span>Legacy codebase</span></div>
+            </div>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-marker"><span>05</span></div>
+            <div class="tl-card">
+              <p class="tl-date mono">[2023 — 2025]</p>
+              <h3>Building a product from zero</h3>
+              <p>
+                The organization started a new edtech product: a mini-app platform where creators and instructors
+                sell courses. I joined the core team from the early stages and helped grow it into a complete
+                learning platform.
+              </p>
+              <div class="tags"><span>Product engineering</span><span>Scaling</span><span>Ownership</span></div>
+            </div>
+          </li>
+
+          <li class="tl-item reveal current">
+            <div class="tl-marker"><span>06</span></div>
+            <div class="tl-card">
+              <p class="tl-date mono">[2025] — Present</p>
+              <h3>Chief Technology Officer</h3>
+              <p>
+                My focus shifted from shipping features to owning technology: strategy, architecture,
+                infrastructure, and working with the team to build reliably and at scale.
+              </p>
+              <div class="tags"><span>Technical strategy</span><span>System design</span><span>Leadership</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label mono">03 — Experience</p>
+          <h2 class="section-title">Where I've worked.</h2>
+        </div>
+
+        <div class="exp-wrap reveal">
+          <div class="exp-tabs" role="tablist">
+            <button class="exp-tab active" data-tab="cto" role="tab">CTO</button>
+            <button class="exp-tab" data-tab="core" role="tab">Core Engineering</button>
+            <button class="exp-tab" data-tab="intern" role="tab">Web Dev Intern</button>
+          </div>
+
+          <div class="exp-panels">
+            <article class="exp-panel active" id="tab-cto">
+              <h3>Chief Technology Officer <span class="at">@ [Company Name]</span></h3>
+              <p class="exp-date mono">[Month Year] — Present</p>
+              <ul>
+                <li>Set technical strategy and make key engineering decisions for the product.</li>
+                <li>Own software architecture and system design across backend and frontend.</li>
+                <li>Remain hands-on in engineering where it matters most.</li>
+                <li>Responsible for infrastructure, deployment, performance, scalability and reliability.</li>
+                <li>Work with the engineering team and product side on planning and roadmap.</li>
+              </ul>
+            </article>
+
+            <article class="exp-panel" id="tab-core">
+              <h3>Software Engineer, Core Team <span class="at">@ [Company Name]</span></h3>
+              <p class="exp-date mono">[Month Year] — [Month Year]</p>
+              <ul>
+                <li>Worked on a major new version of an enterprise platform, adapting it to a messaging platform's mini-app environment.</li>
+                <li>Dealt with platform integration, compatibility, and optimization inside an existing codebase.</li>
+                <li>Joined the core team of a new edtech product from its early stages.</li>
+                <li>Built and maintained features across course management, content delivery, assessments, certificates, payments and analytics.</li>
+              </ul>
+            </article>
+
+            <article class="exp-panel" id="tab-intern">
+              <h3>Web Development Intern → Developer <span class="at">@ [Company Name]</span></h3>
+              <p class="exp-date mono">[Month Year] — [Month Year]</p>
+              <ul>
+                <li>Started as a frontend intern in the external client projects division.</li>
+                <li>Grew into shared responsibilities across backend, databases, server administration and deployment.</li>
+                <li>Contributed to projects in enterprise, charity, and international education domains.</li>
+                <li>Mentored students in a frontend development bootcamp.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label mono">04 — Projects</p>
+          <h2 class="section-title">Selected work.</h2>
+          <p class="section-sub">Different domains, different users — each one taught me something new.</p>
+        </div>
+
+        <article class="feature-project reveal">
+          <div class="fp-content">
+            <p class="fp-kicker mono">Featured · Product</p>
+            <h3>[Product Name] — Educational Platform</h3>
+            <p>
+              A learning platform that runs inside a messaging app's mini-app ecosystem, letting creators and
+              instructors publish and sell courses. I was part of the core team from the early stages and
+              today lead its technical direction.
+            </p>
+            <ul class="feature-list">
+              <li>Course management & publishing</li>
+              <li>Video & content delivery</li>
+              <li>Online learning experiences</li>
+              <li>User management</li>
+              <li>Assessments & exams</li>
+              <li>Certificates</li>
+              <li>Payments & installments</li>
+              <li>Analytics & reporting</li>
+              <li>Dedicated creator mini-apps</li>
+            </ul>
+            <a href="[product-url]" class="link-arrow">View product →</a>
+          </div>
+          <div class="fp-visual" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-head"><i></i><i></i><i></i></div>
+              <div class="mock-body">
+                <div class="mock-hero"></div>
+                <div class="mock-row"><span></span><span></span><span></span></div>
+                <div class="mock-line w80"></div>
+                <div class="mock-line w60"></div>
+                <div class="mock-bar"><span style="width:68%"></span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="pc-icon">▦</div>
+            <h3>[Project A] — Enterprise Management Platform</h3>
+            <p>A comprehensive platform for managing complex organizational workflows. Building and maintaining a large-scale application.</p>
+            <div class="tags"><span>Large-scale app</span><span>Workflows</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="pc-icon">♥</div>
+            <h3>[Project B] — Charity & Donation Platform</h3>
+            <p>A digital platform for charitable contributions and social support, focused on accessible and reliable user experiences.</p>
+            <div class="tags"><span>Accessibility</span><span>Reliability</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="pc-icon">◎</div>
+            <h3>[Project C] — International Educational Platform</h3>
+            <p>A Quranic and educational website serving an international audience, focused on content presentation and accessibility.</p>
+            <div class="tags"><span>Content</span><span>International users</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="pc-icon">✦</div>
+            <h3>[Project D] — Frontend Bootcamp</h3>
+            <p>Helped organize and deliver a frontend bootcamp, mentoring students through core concepts and hands-on development.</p>
+            <div class="tags"><span>Mentoring</span><span>Teaching</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label mono">05 — Skills</p>
+          <h2 class="section-title">What I work with.</h2>
+          <p class="section-sub">The tools I reach for — from the interface to real-time infrastructure.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="pc-icon">◧</div>
+            <h3>Frontend</h3>
+            <div class="tags"><span>React</span><span>Zustand</span><span>React Query</span><span>[More]</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="pc-icon">⚡</div>
+            <h3>Backend &amp; Real-time</h3>
+            <div class="tags"><span>Go (Golang)</span><span>Go Fiber</span><span>Laravel</span><span>LiveKit</span><span>WebSocket</span><span>REST APIs</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="pc-icon">⛁</div>
+            <h3>Databases &amp; Messaging</h3>
+            <div class="tags"><span>[Database]</span><span>[Database]</span><span>NATS</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="pc-icon">⚙</div>
+            <h3>DevOps &amp; Tools</h3>
+            <div class="tags"><span>CI/CD</span><span>Server administration</span><span>Deployment</span><span>[Tool]</span></div>
+          </div>
+        </div>
+        <p class="also reveal"><span class="mono">Also working with:</span> Zustand · React Query · Go Fiber · LiveKit · WebSocket · REST APIs · NATS · CI/CD</p>
+      </div>
+    </section>
+
+    <!-- ============ LEADERSHIP ============ -->
+    <section class="section" id="leadership">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-label mono">06 — Leadership</p>
+          <h2 class="section-title">How I think about engineering.</h2>
+        </div>
+        <div class="principles">
+          <div class="principle reveal">
+            <span class="p-num mono">01</span>
+            <h3>Understand the whole system</h3>
+            <p>Working across every layer early on taught me that most problems live between components, not inside them.</p>
+          </div>
+          <div class="principle reveal">
+            <span class="p-num mono">02</span>
+            <h3>Build for the product, not the résumé</h3>
+            <p>Technical decisions should serve users and the team that maintains the code — not trends.</p>
+          </div>
+          <div class="principle reveal">
+            <span class="p-num mono">03</span>
+            <h3>Reliability is a feature</h3>
+            <p>When people pay for courses and learn on your platform, performance and uptime are part of the experience.</p>
+          </div>
+          <div class="principle reveal">
+            <span class="p-num mono">04</span>
+            <h3>Grow people, not just code</h3>
+            <p>From mentoring bootcamp students to working with my team today, helping others learn is part of the job.</p>
+          </div>
+        </div>
+        <blockquote class="quote reveal">
+          “[A short personal quote about how you lead or why you build software.]”
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="section-label mono">07 — Contact</p>
+        <h2 class="contact-title">Let's build something.</h2>
+        <p class="section-sub">Whether it's a product, a technical challenge, or just a conversation — my inbox is open.</p>
+        <a href="mailto:[your@email.com]" class="btn btn-primary btn-lg">[your@email.com]</a>
+        <div class="socials">
+          <a href="[https://github.com/username]" target="_blank" rel="noopener">GitHub</a>
+          <a href="[https://linkedin.com/in/username]" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="[https://x.com/username]" target="_blank" rel="noopener">X / Twitter</a>
+          <a href="[resume.pdf]" target="_blank" rel="noopener">Résumé</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> [Your Name]</span>
+      <span class="mono">Designed & built by [Your Name]</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

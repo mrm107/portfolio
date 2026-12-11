@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>[Your Name] OS — Portfolio</title>
+  <meta name="description" content="[Your Name] — Software engineer, full-stack developer and CTO. Explore my journey as an operating system." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="os.css" />
+</head>
+<body>
+  <!-- Boot screen -->
+  <div id="boot" class="boot">
+    <div class="boot-inner">
+      <div class="boot-logo">&lt;/&gt;</div>
+      <pre id="bootLog" class="boot-log"></pre>
+      <div class="boot-bar"><span id="bootBar"></span></div>
+      <p class="boot-skip">Press any key or click to skip</p>
+    </div>
+  </div>
+
+  <!-- Desktop -->
+  <div id="desktop" class="desktop" data-wallpaper="aurora">
+    <header class="menubar">
+      <div class="mb-left">
+        <button class="mb-logo" id="osMenuBtn">&lt;/&gt; <b>[Name]OS</b></button>
+        <span class="mb-app" id="mbApp">Desktop</span>
+      </div>
+      <div class="mb-right">
+        <button class="mb-btn" data-open="terminal" title="Terminal">⌘ Terminal</button>
+        <button class="mb-btn" data-open="contact">✉ Contact</button>
+        <span class="mb-clock" id="clock"></span>
+      </div>
+      <div class="os-menu" id="osMenu" hidden>
+        <button data-open="about">About this developer</button>
+        <button data-open="settings">Settings…</button>
+        <hr />
+        <a href="../classic/index.html">Switch to classic site</a>
+        <button id="rebootBtn">Restart…</button>
+      </div>
+    </header>
+
+    <div class="desktop-icons" id="desktopIcons"></div>
+
+    <div id="windows"></div>
+
+    <nav class="dock" id="dock"></nav>
+
+    <div class="ctx" id="ctx" hidden>
+      <button data-open="readme">Open README</button>
+      <button data-open="terminal">Open Terminal</button>
+      <button data-action="wallpaper">Next wallpaper</button>
+      <button data-action="arrange">Close all windows</button>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="os.js"></script>
+</body>
+</html>
