@@ -31,7 +31,7 @@ export function Mark({ size = 20 }: { size?: number }) {
 /* ------------------------------------------------------------------ XP icons (from /public/xp/icons) */
 const XP_ICON: Record<string, string> = {
   welcome: "notepad", files: "folder", folder: "folder", projects: "folder-apps", people: "people", contact: "mail", about: "computer",
-  terminal: "cmd", settings: "control", globe: "ie", recycle: "recycle", album: "pictures", help: "help", search: "search",
+  terminal: "cmd", settings: "control", globe: "ie", browser: "ie", recycle: "recycle", album: "pictures", help: "help", search: "search",
 };
 export function AppTile({ app, size = 40 }: { app: string; size?: number }) {
   return <img className="xp-icon" src={`/xp/icons/${XP_ICON[app] ?? app}.png`} width={size} height={size} alt="" draggable={false} />;
@@ -347,7 +347,7 @@ function StartMenu() {
     { key: "settings", label: "Control Panel", icon: <AppTile app="settings" size={22} />, run: () => open("settings") },
     { key: "terminal", label: "Command Prompt", icon: <AppTile app="terminal" size={22} />, run: () => open("terminal") },
     ...(Object.entries(profile.links) as [string, string][]).filter(([k]) => k === "linkedin" || k === "github").map(([k, u]) => ({
-      key: k, label: k === "linkedin" ? "LinkedIn" : "GitHub", icon: <AppTile app="globe" size={22} />, run: () => window.open(u, "_blank"),
+      key: k, label: k === "linkedin" ? "LinkedIn" : "GitHub", icon: <AppTile app="globe" size={22} />, run: () => open("browser", u),
     })),
   ];
   const results = useMemo(() => {
@@ -506,6 +506,28 @@ export function Shell() {
     window.addEventListener("keydown", k);
     return () => window.removeEventListener("keydown", k);
   }, []);
+  // links inside windows open in the built-in browser; ctrl/⌘/middle-click still use the real one
+  const [linkMenu, setLinkMenu] = useState<{ x: number; y: number; url: string } | null>(null);
+  useEffect(() => {
+    const ext = (a: HTMLAnchorElement | null) => (a && /^https?:/.test(a.href) && a.closest(".win-layer") ? a : null);
+    const click = (e: MouseEvent) => {
+      const a = ext((e.target as HTMLElement).closest?.("a[href]") as HTMLAnchorElement | null);
+      if (!a || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      useOS.getState().open("browser", a.href);
+    };
+    const ctx = (e: MouseEvent) => {
+      const a = ext((e.target as HTMLElement).closest?.("a[href]") as HTMLAnchorElement | null);
+      if (!a) return;
+      e.preventDefault();
+      e.stopPropagation();
+      setLinkMenu({ x: Math.min(e.clientX, window.innerWidth - 220), y: Math.min(e.clientY, window.innerHeight - 110), url: a.href });
+    };
+    document.addEventListener("click", click);
+    document.addEventListener("contextmenu", ctx, true);
+    return () => { document.removeEventListener("click", click); document.removeEventListener("contextmenu", ctx, true); };
+  }, []);
+
   // greet first-time visitors with the README
   useEffect(() => { if (loggedIn && !sessionStorage.getItem("greeted")) { sessionStorage.setItem("greeted", "1"); useOS.getState().open("welcome"); } }, [loggedIn]);
 
@@ -518,6 +540,17 @@ export function Shell() {
         </AnimatePresence>
       </div>
       <AnimatePresence>{os.start && <StartMenu key="start" />}</AnimatePresence>
+      {linkMenu && (
+        <>
+          <div className="ctx-away" onPointerDown={() => setLinkMenu(null)} onContextMenu={(e) => { e.preventDefault(); setLinkMenu(null); }} />
+          <div className="ctx" style={{ left: linkMenu.x, top: linkMenu.y }}>
+            <button className="bold" onClick={() => { setLinkMenu(null); os.open("browser", linkMenu.url); }}>Open in Internet Explorer</button>
+            <button onClick={() => { setLinkMenu(null); window.open(linkMenu.url, "_blank", "noopener"); }}>Open in your browser (new tab)</button>
+            <hr />
+            <button onClick={() => { setLinkMenu(null); navigator.clipboard?.writeText(linkMenu.url).catch(() => {}); }}>Copy Shortcut</button>
+          </div>
+        </>
+      )}
       <Taskbar mobile={mobile} />
       <AnimatePresence>{booted && !loggedIn && <Login key="login" onDone={() => { sessionStorage.setItem("loggedin", "1"); setLoggedIn(true); }} />}</AnimatePresence>
       <AnimatePresence>{!booted && <Boot key="boot" onDone={() => { sessionStorage.setItem("booted", "1"); setBooted(true); }} />}</AnimatePresence>

@@ -1,0 +1,128 @@
+{
+  "username1": {
+    "name": "[Friend Name 1]",
+    "avatar": "/people/username1.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username2": {
+    "name": "[Friend Name 2]",
+    "avatar": "/people/username2.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username3": {
+    "name": "[Friend Name 3]",
+    "avatar": "/people/username3.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username4": {
+    "name": "[Friend Name 4]",
+    "avatar": "/people/username4.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username5": {
+    "name": "[Friend Name 5]",
+    "avatar": "/people/username5.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username6": {
+    "name": "[Friend Name 6]",
+    "avatar": "/people/username6.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username7": {
+    "name": "[Friend Name 7]",
+    "avatar": "/people/username7.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username8": {
+    "name": "[Friend Name 8]",
+    "avatar": "/people/username8.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username9": {
+    "name": "[Friend Name 9]",
+    "avatar": "/people/username9.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username10": {
+    "name": "[Friend Name 10]",
+    "avatar": "/people/username10.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username11": {
+    "name": "[Friend Name 11]",
+    "avatar": "/people/username11.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username12": {
+    "name": "[Friend Name 12]",
+    "avatar": "/people/username12.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username13": {
+    "name": "[Friend Name 13]",
+    "avatar": "/people/username13.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  },
+  "username14": {
+    "name": "[Friend Name 14]",
+    "avatar": "/people/username14.jpg",
+    "links": {
+      "linkedin": "[https://linkedin.com/in/username]",
+      "github": "[https://github.com/username]",
+      "email": "mailto:[friend@email.com]"
+    }
+  }
+}

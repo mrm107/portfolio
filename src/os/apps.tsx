@@ -1,8 +1,9 @@
-import { Trash2, BookOpen, FolderOpen, Mail, Settings2, SquareTerminal, UserRound, Users, Images, type LucideIcon } from "lucide-react";
+import { Globe, Trash2, BookOpen, FolderOpen, Mail, Settings2, SquareTerminal, UserRound, Users, Images, type LucideIcon } from "lucide-react";
 import { albums } from "../data/albums";
 import { AlbumApp } from "../apps/AlbumApp";
 import { FilesApp } from "../apps/FilesApp";
 import { PeopleApp } from "../apps/PeopleApp";
+import { BrowserApp } from "../apps/BrowserApp";
 import { TerminalApp } from "../apps/TerminalApp";
 import { AboutApp, ContactApp, RecycleApp, SettingsApp, WelcomeApp } from "../apps/SimpleApps";
 import type { AppId, Win } from "./store";
@@ -16,6 +17,7 @@ export const APPS: Record<AppId, { title: string; bin: string; icon: LucideIcon;
   contact: { title: "Contact", bin: "mail", icon: Mail, desc: "Write me a message" },
   settings: { title: "Settings", bin: "settings", icon: Settings2, desc: "Accent color and wallpaper" },
   recycle: { title: "Recycle Bin", bin: "recycle", icon: Trash2, desc: "Things I left behind" },
+  browser: { title: "Internet Explorer", bin: "browser", icon: Globe, desc: "Browse the web" },
   album: { title: "Album", bin: "album", icon: Images, desc: "" },
 };
 
@@ -23,6 +25,7 @@ export function winTitle(w: Win) {
   if (w.app === "album") return albums.find((a) => a.id === w.arg)?.title ?? "Album";
   if (w.app === "files") return w.arg === "project" ? "~/albums/projects" : "~/albums/career";
   if (w.app === "terminal") return "guest@portfolio: ~";
+  if (w.app === "browser" && w.arg) { try { return `${new URL(w.arg, location.href).hostname || w.arg} - Internet Explorer`; } catch { /* fallthrough */ } }
   return APPS[w.app].title;
 }
 
@@ -37,5 +40,6 @@ export function AppBody({ win, focused }: { win: Win; focused: boolean }) {
     case "settings": return <SettingsApp />;
     case "welcome": return <WelcomeApp />;
     case "recycle": return <RecycleApp />;
+    case "browser": return <BrowserApp url={win.arg} />;
   }
 }

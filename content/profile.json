@@ -1,0 +1,54 @@
+{
+  "name": "[Your Name]",
+  "firstName": "[Name]",
+  "role": "Software Engineer & CTO",
+  "company": "[Company Name]",
+  "location": "[City, Country]",
+  "email": "[your@email.com]",
+  "avatar": "/people/me.jpg",
+  "intro": "I came to software from a completely different field. I learned by building real things on small teams, helped grow a product from its first lines of code, and today lead its technology.",
+  "links": {
+    "linkedin": "[https://linkedin.com/in/username]",
+    "github": "https://github.com/mrm107",
+    "x": "[https://x.com/username]",
+    "telegram": "[https://t.me/username]",
+    "email": "mailto:[your@email.com]"
+  },
+  "resume": "[/resume.pdf]",
+  "skills": [
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "Zustand",
+        "React Query"
+      ]
+    },
+    {
+      "group": "Backend & Real-time",
+      "items": [
+        "Go",
+        "Go Fiber",
+        "Laravel",
+        "LiveKit",
+        "WebSocket",
+        "REST APIs"
+      ]
+    },
+    {
+      "group": "Databases & Messaging",
+      "items": [
+        "[Database]",
+        "NATS"
+      ]
+    },
+    {
+      "group": "DevOps & Tools",
+      "items": [
+        "CI/CD",
+        "Server administration",
+        "Deployment"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-export type AppId = "recycle" | "welcome" | "album" | "files" | "people" | "terminal" | "contact" | "about" | "settings";
+export type AppId = "recycle" | "welcome" | "album" | "files" | "people" | "terminal" | "contact" | "about" | "settings" | "browser";
 
 export interface Win {
   id: string;
@@ -30,7 +30,7 @@ export const WORKSPACES = [{ n: 1, name: "desktop" }] as const;
 
 const SIZES: Partial<Record<AppId, [number, number]>> = {
   album: [1040, 660], files: [820, 540], people: [860, 560], terminal: [760, 480],
-  contact: [760, 520], about: [640, 600], settings: [560, 520], welcome: [600, 560], recycle: [520, 380],
+  contact: [760, 520], about: [640, 600], settings: [560, 520], welcome: [600, 560], recycle: [520, 380], browser: [980, 640],
 };
 
 interface OS {
